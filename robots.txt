@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prosper203.github.io/estateflow-site/sitemap.xml
