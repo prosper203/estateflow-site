@@ -1,0 +1,36 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tealWave" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00A896;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0B2545;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="goldCoin" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#F0C040;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#B8860B;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background skyscrapers -->
+  <path d="M45 110 L75 55 L75 110 Z" fill="#0B2545" />
+  <path d="M90 40 L115 45 L115 110 Z" fill="#00A896" />
+  <path d="M130 70 L155 110 Z" fill="#00A896" />
+
+  <!-- House base -->
+  <path d="M60 110 L140 110 L140 140 L60 140 Z" fill="#FFFFFF" />
+
+  <!-- House roof -->
+  <path d="M50 110 L100 70 L150 110" fill="none" stroke="#0B2545" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" />
+
+  <!-- House window -->
+  <rect x="90" y="92" width="20" height="20" fill="#0B2545" />
+  <path d="M100 92 L100 112 M90 102 L110 102" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Flowing teal wave -->
+  <path d="M40 125 Q70 140 100 125 Q130 110 160 125" fill="none" stroke="url(#tealWave)" stroke-width="18" stroke-linecap="round" />
+  <path d="M50 135 Q80 150 110 135 Q140 120 170 135" fill="none" stroke="#00A896" stroke-width="10" stroke-linecap="round" opacity="0.7" />
+
+  <!-- Gold coin -->
+  <circle cx="150" cy="100" r="16" fill="url(#goldCoin)" />
+  <circle cx="150" cy="100" r="14" fill="none" stroke="#D4A017" stroke-width="2" />
+  <text x="150" y="106" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dy=".35em">$</text>
+</svg>
