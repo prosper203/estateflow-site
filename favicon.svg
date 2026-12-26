@@ -1,0 +1,7 @@
+<svg width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+  <rect width="32" height="32" fill="#0B2545" rx="6" />
+  <path d="M8 16 L16 10 L24 16 L24 22 L8 22 Z" fill="#00A896" />
+  <path d="M12 16 L16 12 L20 16" fill="none" stroke="#0B2545" stroke-width="2" stroke-linejoin="round" />
+  <circle cx="24" cy="18" r="4" fill="#F0C040" />
+  <text x="24" y="20" font-family="Arial, sans-serif" font-size="5" font-weight="bold" fill="#0B2545" text-anchor="middle" dy=".3em">$</text>
+</svg>
